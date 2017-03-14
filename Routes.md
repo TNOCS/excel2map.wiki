@@ -9,4 +9,4 @@
 |/api/projects/{projectId}| put | Used to update a project | - | yes|
 |/api/layers/{layerId} | get | Used to get a layer | - | yes |
 |/api/layers/{layerId} | put | Used to update a layer | - | yes |
-|/api/projects/{projectId}/group/{groupId}/layer/{layerId}| fdelete | Used to delete a layer | - | yes| 
+|/api/projects/{projectId} /group/{groupId}/layer/{layerId}| fdelete | Used to delete a layer | - | yes| 
